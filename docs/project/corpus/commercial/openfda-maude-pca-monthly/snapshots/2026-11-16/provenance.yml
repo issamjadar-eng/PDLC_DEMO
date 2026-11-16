@@ -1,0 +1,26 @@
+dataset: commercial/openfda-maude-pca-monthly
+snapshot: '2026-11-16'
+created_at: '2026-11-16T13:17:07+00:00'
+sources:
+- type: openfda-count
+  url: https://api.fda.gov/device/event.json?search=device.device_report_product_code%3AMEA+AND+date_received%3A%5B20230101+TO+20301231%5D&count=date_received
+  retrieved_at: '2026-11-16T13:17:06+00:00'
+  usage_rights: public-domain (openFDA — https://open.fda.gov/license/)
+  files:
+  - path: raw/page-001.json
+    sha256: 28e77ee1060e64bdec5aae7205e236ee20998ce926713375d9bf470ee286f095
+transforms:
+- step: normalize
+  spec:
+    type: openfda-count
+    output: records.csv
+  outputs:
+  - path: normalized/records.csv
+    sha256: 5c9d80f9427cc7eaf9c52b5c9179c8b4758eae26f0bd91ced0371adae1bf4a67
+    parents:
+    - 28e77ee1060e64bdec5aae7205e236ee20998ce926713375d9bf470ee286f095
+assumptions_referenced: []
+checks:
+  schema_valid: true
+  asserts_passed: true
+  row_count: 1003
