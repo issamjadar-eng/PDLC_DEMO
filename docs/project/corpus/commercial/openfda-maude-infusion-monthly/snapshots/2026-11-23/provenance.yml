@@ -1,0 +1,26 @@
+dataset: commercial/openfda-maude-infusion-monthly
+snapshot: '2026-11-23'
+created_at: '2026-11-23T15:35:45+00:00'
+sources:
+- type: openfda-count
+  url: https://api.fda.gov/device/event.json?search=device.device_report_product_code%3AFRN+AND+date_received%3A%5B20230101+TO+20301231%5D&count=date_received
+  retrieved_at: '2026-11-23T15:35:44+00:00'
+  usage_rights: public-domain (openFDA — https://open.fda.gov/license/)
+  files:
+  - path: raw/page-001.json
+    sha256: f6aceb0760e5fc6c006218eb2b01be2c732f5be966c12898ad014d23e5bb77a7
+transforms:
+- step: normalize
+  spec:
+    type: openfda-count
+    output: records.csv
+  outputs:
+  - path: normalized/records.csv
+    sha256: 0f136bf6eebb0f58f17fd944f2545a3f23486a88af7ae044725601e23194f78c
+    parents:
+    - f6aceb0760e5fc6c006218eb2b01be2c732f5be966c12898ad014d23e5bb77a7
+assumptions_referenced: []
+checks:
+  schema_valid: true
+  asserts_passed: true
+  row_count: 1288
