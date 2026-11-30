@@ -1,0 +1,410 @@
+{
+  "meta": {
+    "disclaimer": "Do not rely on openFDA to make decisions regarding medical care. While we make every effort to ensure that data is accurate, you should assume all results are unvalidated. We may limit or otherwise restrict your access to the API in line with our Terms of Service.",
+    "terms": "https://open.fda.gov/terms/",
+    "license": "https://open.fda.gov/license/",
+    "last_updated": "2026-11-18"
+  },
+  "results": [
+    {
+      "term": "CAREFUSION SD",
+      "count": 56038
+    },
+    {
+      "term": "CAREFUSION 303, INC.",
+      "count": 15867
+    },
+    {
+      "term": "BAXTER HEALTHCARE CORPORATION",
+      "count": 8945
+    },
+    {
+      "term": "ICU MEDICAL, INC.",
+      "count": 7607
+    },
+    {
+      "term": "SMITHS MEDICAL ASD, INC.",
+      "count": 7302
+    },
+    {
+      "term": "MEDTRONIC PUERTO RICO OPERATIONS CO.",
+      "count": 5481
+    },
+    {
+      "term": "FRESENIUS KABI USA, LLC",
+      "count": 2530
+    },
+    {
+      "term": "FRESENIUS KABI USA LLC",
+      "count": 2189
+    },
+    {
+      "term": "ZYNO MEDICAL, LLC",
+      "count": 1733
+    },
+    {
+      "term": "SMITHS MEDICAL ASD, INC",
+      "count": 1668
+    },
+    {
+      "term": "BAXTER INTERNATIONAL INC.",
+      "count": 1560
+    },
+    {
+      "term": "FRESENIUS VIAL S.A.S.",
+      "count": 1543
+    },
+    {
+      "term": "ICU Medical, Inc.",
+      "count": 1364
+    },
+    {
+      "term": "ICU Medical Costa Rica Ltd.",
+      "count": 1232
+    },
+    {
+      "term": "FRESENIUS VIAL S.A.S",
+      "count": 1114
+    },
+    {
+      "term": "Medtronic Puerto Rico Operations Co.",
+      "count": 640
+    },
+    {
+      "term": "Fresenius Kabi USA LLC",
+      "count": 602
+    },
+    {
+      "term": "ICU MEDICAL, INC",
+      "count": 595
+    },
+    {
+      "term": "SMITH¿S MEDICAL ASD, INC.",
+      "count": 583
+    },
+    {
+      "term": "ICU MEDICAL COSTA RICA LTD.",
+      "count": 546
+    },
+    {
+      "term": "B BRAUN MELSUNGEN AG",
+      "count": 477
+    },
+    {
+      "term": "MOOG MEDICAL DEVICES GROUP",
+      "count": 448
+    },
+    {
+      "term": "B. BRAUN MELSUNGEN AG",
+      "count": 350
+    },
+    {
+      "term": "B. BRAUN AVITUM AG",
+      "count": 248
+    },
+    {
+      "term": "ICU MEDICAL",
+      "count": 225
+    },
+    {
+      "term": "MEDTRONIC MINIMED",
+      "count": 207
+    },
+    {
+      "term": "ICU Medical, Inc",
+      "count": 190
+    },
+    {
+      "term": "MOOG MEDICAL DEVICES",
+      "count": 182
+    },
+    {
+      "term": "MOOG COSTA RICA, SRL",
+      "count": 168
+    },
+    {
+      "term": "",
+      "count": 149
+    },
+    {
+      "term": "MOOG / ZEVEX, INC.",
+      "count": 144
+    },
+    {
+      "term": "EITAN MEDICAL LTD.",
+      "count": 143
+    },
+    {
+      "term": "Zyno Medical, LLC",
+      "count": 131
+    },
+    {
+      "term": "ICU MEDICAL, INC., OAKDALE MN",
+      "count": 114
+    },
+    {
+      "term": "RMS MEDICAL / KORU MEDICAL SYSTEMS, INC.",
+      "count": 96
+    },
+    {
+      "term": "B Braun Melsungen AG",
+      "count": 91
+    },
+    {
+      "term": "KORU MEDICAL SYSTEMS, INC.",
+      "count": 82
+    },
+    {
+      "term": "B. BRAUN MEDICAL INC.",
+      "count": 74
+    },
+    {
+      "term": "SMITHS MEDICAL / ICU MEDICAL, INC.",
+      "count": 74
+    },
+    {
+      "term": "ZYNO MEDICAL LLC",
+      "count": 73
+    },
+    {
+      "term": "BELMONT MEDICAL TECHNOLOGIES",
+      "count": 69
+    },
+    {
+      "term": "MILLYARD ADVANCED MEDICAL PRODUCTS, LLC",
+      "count": 66
+    },
+    {
+      "term": "SMITHS MEDICAL MD, INC",
+      "count": 58
+    },
+    {
+      "term": "RMS MEDICAL/KORU MEDICAL SYSTEMS, INC.",
+      "count": 50
+    },
+    {
+      "term": "Eitan Medical Ltd.",
+      "count": 49
+    },
+    {
+      "term": "Millyard Advanced Medical Products, LLC",
+      "count": 46
+    },
+    {
+      "term": "RMS MEDICAL/ KORU MEDICAL SYSTEMS, INC.",
+      "count": 46
+    },
+    {
+      "term": "FRESENIUS KABI DEUTSCHLAND GMBH",
+      "count": 42
+    },
+    {
+      "term": "KORU MEDICAL SYSTEMS",
+      "count": 42
+    },
+    {
+      "term": "ZEVEX, INC.",
+      "count": 42
+    },
+    {
+      "term": "MOOG/ZEVEX, INC.",
+      "count": 37
+    },
+    {
+      "term": "SMITHS MEDICAL/ICU MEDICAL, INC.",
+      "count": 37
+    },
+    {
+      "term": "IRADIMED CORPORATION",
+      "count": 32
+    },
+    {
+      "term": "EITAN MEDICAL LTD",
+      "count": 28
+    },
+    {
+      "term": "PHILLIPS-MEDISIZE A/S",
+      "count": 28
+    },
+    {
+      "term": "B.BRAUN MELSUNGEN AG",
+      "count": 27
+    },
+    {
+      "term": "ICU MEDICAL, INC./SMITHS MEDICAL",
+      "count": 25
+    },
+    {
+      "term": "ZEVEX, INC./MOOG, INC.",
+      "count": 22
+    },
+    {
+      "term": "RMS MEDICAL /KORU MEDICAL SYSTEMS, INC.",
+      "count": 21
+    },
+    {
+      "term": "B.Braun Melsungen AG",
+      "count": 19
+    },
+    {
+      "term": "BD/CAREFUSION 303, INC.",
+      "count": 19
+    },
+    {
+      "term": "Fresenius Kabi USA, LLC",
+      "count": 19
+    },
+    {
+      "term": "SMITHS MEDICAL ASD, INC./ ICU MEDICAL, INC.",
+      "count": 18
+    },
+    {
+      "term": "UNKNOWN",
+      "count": 18
+    },
+    {
+      "term": "ZEVEX, INC./ MOOG, INC.",
+      "count": 18
+    },
+    {
+      "term": "BECTON DICKINSON INFUSION THERAPY SYSTEMS INC. S.A. DE C.V.",
+      "count": 17
+    },
+    {
+      "term": "Moog Medical Devices Group",
+      "count": 17
+    },
+    {
+      "term": "UNK",
+      "count": 17
+    },
+    {
+      "term": "AVANOS MEDICAL INC.",
+      "count": 16
+    },
+    {
+      "term": "MOOG, INC. / ZEVEX, INC.",
+      "count": 16
+    },
+    {
+      "term": "KORU MEDICAL SYSTEMS, INC./RMS MEDICAL",
+      "count": 15
+    },
+    {
+      "term": "B. Braun Melsungen AG",
+      "count": 14
+    },
+    {
+      "term": "Moog Medical Devices",
+      "count": 14
+    },
+    {
+      "term": "SMITHS MEDICAL ASD, INC. / ICU MEDICAL, INC.",
+      "count": 14
+    },
+    {
+      "term": "SMITHS MEDICAL INTERNATIONAL LTD.",
+      "count": 14
+    },
+    {
+      "term": "ZEVEX INC.",
+      "count": 14
+    },
+    {
+      "term": "ICU Medical Nederland B.V.",
+      "count": 13
+    },
+    {
+      "term": "INFUTRONIX, LLC",
+      "count": 13
+    },
+    {
+      "term": "SMITHS MEDICAL /ICU MEDICAL, INC.",
+      "count": 13
+    },
+    {
+      "term": "ICU Medical Costa Rica Ltd",
+      "count": 11
+    },
+    {
+      "term": "FRESENIUS KABI AG",
+      "count": 10
+    },
+    {
+      "term": "SMITHS MEDICAL MD, INC.",
+      "count": 10
+    },
+    {
+      "term": "MOOG/ ZEVEX, INC.",
+      "count": 9
+    },
+    {
+      "term": "BD/ CAREFUSION 303, INC.",
+      "count": 8
+    },
+    {
+      "term": "ICU MEDICAL HEALTHCARE MANUFACTURING S.A. DE C.V.",
+      "count": 8
+    },
+    {
+      "term": "MOOG COSTA RICA, SRL.",
+      "count": 8
+    },
+    {
+      "term": "MOOG, INC./ZEVEX, INC.",
+      "count": 8
+    },
+    {
+      "term": "Phillips-Medisize A/S",
+      "count": 8
+    },
+    {
+      "term": "SMITHS HEALTHCARE MANUFACTURING S.A. DE C.V.",
+      "count": 8
+    },
+    {
+      "term": "SMITHS MEDICAL ASD",
+      "count": 8
+    },
+    {
+      "term": "SMITH¿S MEDICAL INTERNATIONAL LTD.",
+      "count": 8
+    },
+    {
+      "term": "BD / CAREFUSION 303, INC.",
+      "count": 7
+    },
+    {
+      "term": "ICU Medical Healthcare Manufacturing S.A. de C.V.",
+      "count": 7
+    },
+    {
+      "term": "MOOG COSTA RICA, SRL/ZEVEX, INC.",
+      "count": 7
+    },
+    {
+      "term": "ST PAUL",
+      "count": 7
+    },
+    {
+      "term": "BAXTER HEALTHCARE CORPORATION.",
+      "count": 6
+    },
+    {
+      "term": "CAREFUSION 303, INC./BECTON DICKINSON & COMPANY",
+      "count": 6
+    },
+    {
+      "term": "ICU MEDICAL DE MEXICO, S. DE R.L. DE C.V.",
+      "count": 6
+    },
+    {
+      "term": "ICU MEDICAL INC",
+      "count": 6
+    },
+    {
+      "term": "KORU Medical Systems",
+      "count": 6
+    }
+  ]
+}
